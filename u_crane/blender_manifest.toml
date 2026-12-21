@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+id = "u_crane"
+version = "0.10.0"
+name = "U-Crane Drive"
+tagline = "Film animated cars with a virtual crane and DualSense controller"
+maintainer = "BLENDER_RENDER"
+type = "add-on"
+blender_version_min = "5.3.0"
+platforms = ["macos-arm64"]
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Camera", "Animation"]
+
+[permissions]
+files = "Save selected takes as MP4 previews in the chosen directory"
